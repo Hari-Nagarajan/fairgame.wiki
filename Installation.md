@@ -1,5 +1,3 @@
-## Installation
-
 For Raspberry Pi installation and setup, go [here](#Raspberry-Pi-Setup).
 
 This project uses [Pipenv](https://pypi.org/project/pipenv/) to manage dependencies. Hop in my [Discord](https://discord.gg/hQeUbRv) if you have ideas, need help or just want to tell me about how you got your new 3080. 
