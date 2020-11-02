@@ -13,8 +13,8 @@ Make a copy of `amazon_config.template_json` to `amazon_config.json`:
 **This must be called ```amazon_config.json```, if you get an error about this file not existing, verify the name is exactly ```amazon_config.json```**
 ```json
 {
-  "username": "",
-  "password": "",
+  "username": "generally_your_email_address",
+  "password": "your_amazon_password",
   "asin_list": ["B07JH53M4T","B08HR7SV3M"],
   "amazon_website": "amazon.com"
 }
