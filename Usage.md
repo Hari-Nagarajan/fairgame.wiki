@@ -8,8 +8,9 @@ Thankfully Amazon.com has 1 click order canceling so its not a huge issue. We ar
 --no-image : prevents images from loading on amazon webdriver
 --test : This will not finish the checkout
 ```
-
-Make a copy of `amazon_config.template_json` to `amazon_config.json`:
+#### JSON configuration
+Make a copy of `amazon_config.template_json` to `amazon_config.json`:  
+**This must be called ```amazon_config.json```, if you get an error about this file not existing, verify the name is exactly ```amazon_config.json```**
 ```json
 {
   "username": "",
