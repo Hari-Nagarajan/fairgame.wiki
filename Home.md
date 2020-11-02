@@ -10,7 +10,7 @@
 5.2 [Nvidia (Deprecated)](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Usage#nvidia)  
 5.3 [BestBuy](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Usage#best-buy)  
 6. [Notifications](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Notifications)  
-6.1 [Apprise](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Notifications#apprise)
+6.1 [Apprise](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Notifications#apprise)  
 6.2 [Pavlok](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Notifications#pavlok)  
 6.3 [Testing](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Notifications#testing-notifications)  
 7. [Troubleshooting](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/Troubleshooting)
