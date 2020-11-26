@@ -1,4 +1,4 @@
-I suggest joining the #tech-support channel in [Discord](https://discord.gg/hQeUbRv) for personal assistance if these common fixes don't help.
+I suggest joining the #tech-support channel in [Discord](https://discord.gg/qDY2QBtAW6) for personal assistance if these common fixes don't help.
 
 **Error: ```No config file found, see here on how to fix this: https://github.com/Hari-Nagarajan/nvidia-bot#amazon```**  
 The script cannot find the config file (you didn't rename it, or windows decided it's a text file and gave it the wrong extension). Check the file is named exactly ```amazon_config.json```
