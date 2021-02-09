@@ -17,7 +17,7 @@
 
 Make a copy of `amazon_config.template_json` and rename to `amazon_config.json`:
 
-**(If you are still getting this error, and you think you did the above correctly, you didn't. Look up on Google how to change file extensions)**
+**(If you are still getting this error, and you think you did the above correctly, you didn't. Search "how to change file extensions" on Google)**
 
 ```json
 {
