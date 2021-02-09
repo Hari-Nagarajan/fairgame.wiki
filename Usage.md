@@ -13,6 +13,8 @@
 --no-screenshots : Do not take screenshots
 ```
 
+### !!!!IF YOU WERE DIRECTED HERE BECAUSE OF A CONFIG FILE ERROR MESSAGE!!!!
+
 Make a copy of `amazon_config.template_json` and rename to `amazon_config.json`:
 ```json
 {
