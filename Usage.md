@@ -95,12 +95,4 @@ INFO: "2020-09-25 14:41:04,617 - Order Placed.
 ```
 
 ### Best Buy
-This is fairly basic right now. Just login to the best buy website in your default browser and then run the command as follows:
-
-```
-python app.py bestbuy --sku [SKU]
-```
-
-Example:
-```python
-python app.py bestbuy --sku 6429440
+Deprecated
