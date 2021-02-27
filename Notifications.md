@@ -1,3 +1,5 @@
+# This page is out of date
+
 #### Apprise
 Notifications are now handled by apprise. Apprise lets you send notifications to a large number of supported notification services.
 Check https://github.com/caronc/apprise/wiki for a detailed list. 
