@@ -6,7 +6,7 @@ To get started you'll first need to clone this repository. If you are unfamiliar
 
 [![Alt text](https://img.youtube.com/vi/TvOQubunx6o/0.jpg)](https://www.youtube.com/watch?v=TvOQubunx6o)
 
-Another good source for installing the bot is the following "cheat sheet" created by Easy_XII: (https://docs.google.com/document/d/1grN282tPodM9N57bPq4bbNyKZC01t_4A-sLpzzu_7lM/)
+Another good source for installing the bot is the following ["cheat sheet"](https://docs.google.com/document/d/14kZ0SNC97DFVRStnrdsJ8xbQO1m42v7svy93kUdtX48) created by Easy_XII: 
 
 [!!! YOU WILL NEED TO USE THE 3.8 BRANCH OF PYTHON, 3.9.0 BREAKS DEPENDENCIES !!!](https://www.python.org/downloads/release/python-386/)
 
