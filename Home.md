@@ -1,3 +1,5 @@
+# Most of this Wiki is either out of date or just a replica of the readme. Just read the readme.
+
 ### TOC
 1. [About](https://github.com/Hari-Nagarajan/nvidia-bot/wiki/About)
 2. [Home](https://github.com/Hari-Nagarajan/nvidia-bot/wiki)  
