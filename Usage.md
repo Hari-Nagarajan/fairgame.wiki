@@ -1,18 +1,4 @@
 ### Amazon 
-
-**Amazon flags**
-```
---no-image : prevents images from loading on amazon webdriver
---test : This will not finish the checkout
---delay : modify default delay between page refreshes (3 seconds), use --delay=x, where is is time in seconds (accepts decimals)
---checkshipping : Bot will consider shipping + sales price in reserve check. Without this flag, only free shipping items will be considered
---detailed : Take more screenshots. !!!!!! This could cause you to miss checkouts !!!!!!
---used : Show used items in search listings
---random-delay : Set delay to a random interval
---single-shot : Quit after 1 successful purchase
---no-screenshots : Do not take screenshots
-```
-
 ### !!!!IF YOU WERE DIRECTED HERE BECAUSE OF A CONFIG FILE ERROR MESSAGE!!!!
 
 Make a copy of `amazon_config.template_json` and rename to `amazon_config.json`:
@@ -70,29 +56,3 @@ INFO Enabled Handlers: ['Audio']
 Reading credentials from: amazon_credentials.json
 Credential file password: <enter the previously created password>
 ```
-Example usage:
-
-```
-python app.py amazon --test
-...
-INFO: "2020-09-25 14:40:49,987 - Initializing notification handlers
-INFO: "2020-09-25 14:40:49,988 - Enabled Handlers: ['Audio', 'Twilio', 'Pavlok']
-INFO: "2020-09-25 14:40:54,141 - Already logged in
-INFO: "2020-09-25 14:40:54,141 - Checking stock for items.
-INFO: "2020-09-25 14:40:54,614 - One or more items in stock!
-INFO: "2020-09-25 14:40:54,718 - Pavlok zaped
-INFO: "2020-09-25 14:40:54,848 - SMS Sent: SM68afc07b580f45d1b2527ec4b668f2d8
-INFO: "2020-09-25 14:40:58,771 - Clicking continue.
-INFO: "2020-09-25 14:41:03,816 - Waiting for Cart Page
-INFO: "2020-09-25 14:41:03,826 - On cart page.
-INFO: "2020-09-25 14:41:03,826 - clicking checkout.
-INFO: "2020-09-25 14:41:04,287 - Waiting for Place Your Order Page
-INFO: "2020-09-25 14:41:04,332 - Finishing checkout
-INFO: "2020-09-25 14:41:04,616 - Clicking Button: <selenium.webdriver.remote.webelement.WebElement (session="89f5bfa2d22cf963433ed241494d68c1", element="b3fb2797-383c-413d-8d79-1ddd63013394")>
-INFO: "2020-09-25 14:41:04,617 - Waiting for Order completed page.
-INFO: "2020-09-25 14:41:04,617 - This is a test, so we don't need to wait for the order completed page.
-INFO: "2020-09-25 14:41:04,617 - Order Placed.
-```
-
-### Best Buy
-Deprecated
