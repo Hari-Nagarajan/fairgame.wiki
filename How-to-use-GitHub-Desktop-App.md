@@ -34,7 +34,7 @@ Click `Clone a repository from the internet…`. You will then see a dialog.
 
 [[https://github.com/Hari-Nagarajan/nvidia-bot/blob/master/docs/images/GitHub%20Desktop/5.%20Clone.jpg]]
 
-1. In the Repository URL field, enter: `https://github.com/Hari-Nagarajan/nvidia-bot.git`
+1. In the Repository URL field, enter: `https://github.com/Hari-Nagarajan/fairgame.git`
 1. Use the `Choose` button by the `Local path` field to pick the location the repository will be cloned to.
 
 7. Click `Clone`
